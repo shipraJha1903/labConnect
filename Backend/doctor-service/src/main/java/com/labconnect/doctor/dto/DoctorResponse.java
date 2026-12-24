@@ -1,5 +1,6 @@
 package com.labconnect.doctor.dto;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.*;
 
 import java.time.LocalDateTime;
@@ -9,6 +10,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class DoctorResponse {
+
 
     private Long id;
     private String name;

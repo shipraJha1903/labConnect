@@ -17,6 +17,7 @@ public class ReportController {
 
     @GetMapping("/{reportId}")
     public ReportDashboardResponse getReport(@PathVariable Long reportId){
+        System.out.println(">>> ReportController reached: " + reportId);
         return reportAggregationService.getDashboardReport(reportId);
     }
 

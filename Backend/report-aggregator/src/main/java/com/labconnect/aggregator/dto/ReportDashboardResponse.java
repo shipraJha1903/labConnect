@@ -14,6 +14,8 @@ public class ReportDashboardResponse {
     private PatientResponse patient;
     private DoctorResponse doctor;
     private BillingResponse billing;
+
+    private boolean billingAvailable;
 }
 
 //This is what our Aggregator will ultimately return to React.
